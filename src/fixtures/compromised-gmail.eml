@@ -1,0 +1,40 @@
+Return-Path: <victim.user@gmail.com>
+Received: from mail-qa1-f173.google.com (mail-qa1-f173.google.com [209.85.213.173])
+    by mx.google.com with ESMTPS id q173-200e4a8b2f0-1234567890abcdef
+    for <user@example.com>;
+    Sat, 22 Mar 2025 16:45:00 -0700 (PDT)
+Received: by mail-qa1-f173.google.com with SMTP id q173so7654321yqe.4
+    for <user@example.com>;
+    Sat, 22 Mar 2025 16:44:59 -0700 (PDT)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+    d=gmail.com; s=20231025;
+    h=mime-version:from:date:message-id:subject:content-transfer-encoding;
+    bh=compromisedgmailbh1234567890abcdefghijklmnopqrstuvwxyz==;
+    b=COMPROMISEDGMAILDKIMSIGNATUREBASE64DATAEXAMPLE=
+Message-ID: <CAHk+q9compromised@gmail.com>
+Date: Sat, 22 Mar 2025 16:44:59 -0700
+From: Victim User <victim.user@gmail.com>
+To: user@example.com
+Subject: Urgent invoice payment needed - account updated
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+Authentication-Results: mx.google.com;
+    spf=pass (google.com: domain of victim.user@gmail.com designates 209.85.213.173 as permitted sender) smtp.mailfrom=victim.user@gmail.com;
+    dkim=pass header.d=gmail.com header.s=20231025 header.b=COMPROMISED;
+    dmarc=pass (p=NONE sp=NONE) header.from=gmail.com
+
+Hi,
+
+I'm reaching out because our vendor banking details have changed and I need you to
+update your records urgently.
+
+Please send the outstanding invoice payment of $12,400.00 to the new account below:
+
+Account Name: Vendor Supplies Ltd
+Account Number: GB29NWBK60161331926819
+Sort Code: 60-16-13
+
+This is time-sensitive. Kindly confirm once the transfer is initiated.
+
+Thanks,
+Victim User

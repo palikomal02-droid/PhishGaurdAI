@@ -1,0 +1,51 @@
+Return-Path: <accounts-noreply@gmail.com>
+Received: from mail-yw1-f171.google.com (mail-yw1-f171.google.com [209.85.220.171])
+    by mx.google.com with ESMTPS id a12-200e4a8b2f0-1234567890abcdef
+    for <user@example.com>;
+    Mon, 17 Mar 2025 14:22:10 -0700 (PDT)
+Received: by mail-yw1-f171.google.com with SMTP id f171so1234567ywe.3
+    for <user@example.com>;
+    Mon, 17 Mar 2025 14:22:09 -0700 (PDT)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+    d=gmail.com; s=20231025;
+    h=mime-version:from:date:message-id:subject:content-transfer-encoding;
+    bh=abc123def456ghi789jkl012mno345pqr678stu901vwx234yz=;
+    b=ABCDEFghijklMNOPqrstuvWXYZ1234567890abcdefghijklmnopqrstuvwxyzABCDE
+    FGHIJKLMNOPQRSTUVWXYZ1234567890=
+Message-ID: <CAHk+q9a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s@mail.gmail.com>
+Date: Mon, 17 Mar 2025 14:22:09 -0700
+From: Google Account <accounts-noreply@gmail.com>
+To: user@example.com
+Subject: Your Google Account security update
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+Authentication-Results: mx.google.com;
+    spf=pass (google.com: domain of accounts-noreply@gmail.com designates 209.85.220.171 as permitted sender) smtp.mailfrom=accounts-noreply@gmail.com;
+    dkim=pass header.d=gmail.com header.s=20231025 header.b=ABCDEFgh;
+    dmarc=pass (p=NONE sp=NONE) header.from=gmail.com
+ARC-Authentication-Results: i=1; mx.google.com;
+    spf=pass (google.com: domain of accounts-noreply@gmail.com designates 209.85.220.171 as permitted sender) smtp.mailfrom=accounts-noreply@gmail.com;
+    dkim=pass header.d=gmail.com header.s=20231025 header.b=ABCDEFgh;
+    dmarc=pass (p=NONE sp=NONE) header.from=gmail.com
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed;
+    d=gmail.com; s=20231025;
+    h=mime-version:from:date:message-id:subject:content-transfer-encoding:authentication-results;
+    bh=abc123def456ghi789jkl012mno345pqr678stu901vwx234yz=;
+    b=ARC-signature-data-here-base64encoded
+ARC-Seal: i=1; a=rsa-sha256; d=gmail.com; s=20231025; cv=pass;
+    b=ARC-seal-data-here-base64encoded
+
+Hello,
+
+This is a routine security notification from your Google Account.
+
+We detected a new sign-in to your account from a recognized device. If this was you, no further action is needed.
+
+If you didn=E2=80=99t initiate this sign-in, please review your account activity at:
+https://myaccount.google.com/security/activity
+
+Thank you,
+The Google Accounts Team
+
+-- 
+Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA

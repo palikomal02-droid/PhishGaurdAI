@@ -1,0 +1,49 @@
+Return-Path: <bounces+12345=example.com@newsletter-service.com>
+Received: from smtp.forwarding-service.net (smtp.forwarding-service.net [45.88.123.45])
+    by mx.google.com with ESMTPS id f9-200e4a8b2f0-1234567890abcdef
+    for <user@gmail.com>;
+    Tue, 18 Mar 2025 09:15:32 -0700 (PDT)
+Received: from mail.newsletter-service.com (mail.newsletter-service.com [104.22.15.12])
+    by smtp.forwarding-service.net with SMTP id FWD-9876543210
+    for <user@gmail.com>;
+    Tue, 18 Mar 2025 09:15:30 -0700 (PDT)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+    d=newsletter-service.com; s=20240115;
+    h=from:date:subject:message-id:content-type;
+    bh=xyz789uvw012rst345qrs678tuv901wxy234zab567cde890fgh=;
+    b=NEWSLETTERDKIMSIGNATUREBASE64DATAEXAMPLEONLY=
+Message-ID: <news-5566778899@newsletter-service.com>
+Date: Tue, 18 Mar 2025 09:15:28 -0700
+From: Monthly Newsletter <newsletter@newsletter-service.com>
+To: user@gmail.com
+Subject: Your monthly digest - March 2025
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+Authentication-Results: mx.google.com;
+    spf=fail (google.com: domain of newsletter-service.com does not designate 45.88.123.45 as permitted sender) smtp.mailfrom=bounces+12345=example.com@newsletter-service.com;
+    dkim=pass header.d=newsletter-service.com header.s=20240115;
+    dmarc=fail (p=QUARANTINE sp=QUARANTINE) header.from=newsletter-service.com
+ARC-Authentication-Results: i=1; mx.google.com;
+    spf=pass (newsletter-service.com: domain of newsletter@newsletter-service.com designates 104.22.15.12 as permitted sender) smtp.mailfrom=newsletter@newsletter-service.com;
+    dkim=pass header.d=newsletter-service.com header.s=20240115;
+    dmarc=pass (p=QUARANTINE sp=QUARANTINE) header.from=newsletter-service.com
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed;
+    d=newsletter-service.com; s=20240115;
+    h=from:date:subject:message-id:content-type:authentication-results;
+    bh=xyz789uvw012rst345qrs678tuv901wxy234zab567cde890fgh=;
+    b=ARC-signature-forwarded-data-base64
+ARC-Seal: i=1; a=rsa-sha256; d=newsletter-service.com; s=20240115; cv=pass;
+    b=ARC-seal-forwarded-base64data
+
+Hi,
+
+Here is your monthly newsletter digest from our service.
+
+This is a legitimate forwarded mailing-list message. The original SPF check fails at the
+forwarding hop, but ARC re-vouching passes, so this should be treated as Suspicious /
+Unverified rather than outright phishing.
+
+Read more: https://newsletter-service.com/digest/march-2025
+
+Best regards,
+Newsletter Team

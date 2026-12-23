@@ -1,0 +1,34 @@
+Return-Path: <ceo@vendor-partners.co>
+Received: from mail.vendor-partners.co (mail.vendor-partners.co [185.220.101.44])
+    by mailgw.targetcompany.com with ESMTPS id bec-wire-20250321-001
+    for <accounting@targetcompany.com>;
+    Fri, 21 Mar 2025 08:12:00 +0000
+Message-ID: <VENDOR-20250321-001@vendor-partners.co>
+Date: Fri, 21 Mar 2025 08:12:00 +0000
+From: Sarah Jenkins <ceo@vendor-partners.co>
+To: accounting@targetcompany.com
+Subject: URGENT: Wire transfer required - vendor account change
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+Authentication-Results: mailgw.targetcompany.com;
+    spf=pass (vendor-partners.co: domain of ceo@vendor-partners.co designates 185.220.101.44 as permitted sender) smtp.mailfrom=ceo@vendor-partners.co;
+    dkim=pass header.d=vendor-partners.co header.s=default;
+    dmarc=pass (p=NONE sp=NONE) header.from=vendor-partners.co
+
+Hi Accounting Team,
+
+I'm in a client meeting and need you to process an urgent wire transfer to our vendor.
+
+New banking details for Vendor Partners Co:
+Bank: Global Trust International
+Account: 9876543210
+Routing: 021000021
+SWIFT: GTINTXXXX
+Amount: $48,750.00
+
+Please process this immediately and confirm once done. I'm unavailable by phone but
+can respond to emails.
+
+Thanks,
+Sarah Jenkins
+CEO, Vendor Partners Co.

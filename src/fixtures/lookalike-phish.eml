@@ -1,0 +1,52 @@
+Return-Path: <account-security@paypa1-security.com>
+Received: from smtp.paypa1-security.com (smtp.paypa1-security.com [198.51.100.42])
+    by mailgw.example.net with ESMTP id 9876543210abcdef
+    for <user@example.com>;
+    Wed, 19 Mar 2025 03:45:18 +0000
+Received: from [198.51.100.42] (helo=paypa1-security.com)
+    by smtp.paypa1-security.com with ESMTPA id 54321fedcba09876
+    for <user@example.com>;
+    Wed, 19 Mar 2025 03:45:17 +0000
+Message-ID: <00112233445566778899@paypa1-security.com>
+Date: Wed, 19 Mar 2025 03:45:17 +0000
+From: PayPal Security <account-security@paypa1-security.com>
+To: user@example.com
+Reply-To: paypal-security-verify@support-center.biz
+Subject: URGENT: Your account has been limited - verify now
+Content-Type: multipart/alternative; boundary="boundary1234567890"
+Content-Transfer-Encoding: 7bit
+Authentication-Results: mailgw.example.net;
+    spf=softfail (paypa1-security.com: domain does not designate 198.51.100.42 as permitted sender) smtp.mailfrom=account-security@paypa1-security.com;
+    dkim=none header.d=paypa1-security.com;
+    dmarc=none header.from=paypa1-security.com
+
+--boundary1234567890
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+URGENT: Your PayPal account has been temporarily limited.
+
+We noticed unusual activity on your account. To restore full access, you must verify
+your identity immediately. Failure to verify within 24 hours will result in permanent
+account suspension.
+
+Verify your account here:
+http://paypa1-security.com/verify-account/secure-login?token=abc123xyz789
+
+Or click this secure link:
+<a href="http://paypa1-security.com/verify-account/secure-login?token=abc123xyz789">https://paypal.com/secure-login</a>
+
+PayPal Security Department
+
+--boundary1234567890
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+<html><body>
+<p style="color:#d00;font-weight:bold">URGENT: Your PayPal account has been temporarily limited.</p>
+<p>We noticed unusual activity on your account. To restore full access, you must verify your identity immediately.</p>
+<a href="http://paypa1-security.com/verify-account/secure-login?token=abc123xyz789">https://paypal.com/secure-login</a>
+<br/><br/>
+PayPal Security Department
+</body></html>
+--boundary1234567890--

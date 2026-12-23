@@ -1,0 +1,30 @@
+Return-Path: <shipping-noreply@quick-delivery.net>
+Received: from mta.quick-delivery.net (mta.quick-delivery.net [162.159.100.10])
+    by mail.example.org with ESMTPS id abcd1234efgh5678
+    for <user@example.org>;
+    Thu, 20 Mar 2025 11:30:05 +0000
+Message-ID: <556677889900112233@quick-delivery.net>
+Date: Thu, 20 Mar 2025 11:30:04 +0000
+From: "Amazon Customer Support" <shipping-noreply@quick-delivery.net>
+To: user@example.org
+Reply-To: amazon-security-alerts@refund-center.ru
+Subject: Your Amazon order #403-2299111-7778888 has been delayed
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+Authentication-Results: mail.example.org;
+    spf=pass (quick-delivery.net: domain of shipping-noreply@quick-delivery.net designates 162.159.100.10 as permitted sender) smtp.mailfrom=shipping-noreply@quick-delivery.net;
+    dkim=pass header.d=quick-delivery.net header.s=202501;
+    dmarc=pass (p=NONE sp=NONE) header.from=quick-delivery.net
+
+Dear Valued Customer,
+
+This message appears to come from "Amazon Customer Support" but the actual sending domain
+is quick-delivery.net and the Reply-To points to refund-center.ru (a different country
+TLD). This is a classic display-name spoof combined with a Reply-To/From mismatch.
+
+Do not reply to this message. Do not click any links.
+
+Refund processing link (do not click):
+http://refund-center.ru/amazon-refund/process?order=403-2299111
+
+Customer Care Team
